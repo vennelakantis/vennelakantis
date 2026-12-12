@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @vennelakantis
 - 👀 I’m interested in Data management
 - 🌱 I’m currently learning python
-- 💞️ I’m looking to collaborate on pynse
 - 📫 How to reach me - through email
 
 <!---
