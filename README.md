@@ -1,6 +1,4 @@
 - 👋 Hi, I’m @vennelakantis
-- 👀 I’m interested in Data management
-- 🌱 I’m currently learning python
 - 📫 How to reach me - through email
 
 <!---
